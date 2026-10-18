@@ -105,10 +105,14 @@ described above to be present.)
 
 ## ✒️ Citation
 
+If you find this work useful, please consider citing:
+
 ```bibtex
-@inproceedings{hao2026bgcnav,
-  title     = {BGC-Nav: Cross-Altitude Multi-UAV Collaborative Navigation via Belief-Guided Coupling},
-  author    = {Hao, Jiuwu and Wu, Yueyang and Sun, Liguo and Song, Haolin and Zhang, Zao and Lv, Pin},
+@article{hao2026bgcnav,
+  title   = {BGC-Nav: Cross-Altitude Multi-UAV Collaborative Navigation via Belief-Guided Coupling},
+  author  = {Hao, Jiuwu and Wu, Yueyang and Sun, Liguo and Song, Haolin and Zhang, Zao and Lv, Pin},
+  journal = {arXiv preprint arXiv:2610.14702},
+  year    = {2026}
 }
 ```
 
