@@ -26,9 +26,8 @@ search-and-rescue: a high-altitude UAV builds a Global Belief Memory of
 task-conditioned priors, and the low-altitude agent folds it into its own
 action scoring via **Belief-Guided Coupling** — an advisory bias, never a
 rigid dispatched coordinate, that is overridden the moment the agent detects
-a target itself. On ESARBench, this lets BGC-Nav consistently outperform
-single-agent and existing collaborative baselines, even under unreliable
-high-altitude guidance.
+a target itself. On ESARBench, BGC-Nav achieves state-of-the-art performance on most
+reported metrics.
 
 ## 🛠️ Installation
 
@@ -102,6 +101,24 @@ python3 -c "import result_analysis; result_analysis.analyze_results()"
 
 (`result_analysis.py` expects `log_ours/` and the ESARBench dataset files
 described above to be present.)
+
+## Experiment artifacts update
+
+- **Component ablations.** Added 264 per-task records for three
+  leave-one-component-out runs on the same 88 tasks, with task IDs, run
+  settings and a summary table.
+- **High-altitude guidance reliability.** Added 633 per-task records for
+  APEX, GOTO (AeroDuo-style) and BGC-Nav on 211 shared tasks, along with
+  reliability bins, a results table and a figure.
+- **Metric reproduction.** Added a script to recompute SR, OSR, RS and
+  aggregate stored CDS values from the released records. SR is the
+  fraction of targets matched by agent-reported locations. OSR is the
+  fraction of targets reached within a given distance by the agent's
+  trajectory. A correct report can count toward SR without the vehicle
+  entering the corresponding OSR radius.
+
+See [experiment artifacts](experiments/README.md) for data files, metric
+thresholds and commands.
 
 ## ✒️ Citation
 

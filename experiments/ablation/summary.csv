@@ -1,0 +1,4 @@
+run,bin,n_tasks,sr_pct,osr30_pct,osr60_pct,cds_pct,rs_x100,n_cds
+without_laa,all,88,7.69,7.39,11.29,5.32,13.56,85
+without_dbp,all,88,7.31,6.21,7.95,2.00,12.77,85
+without_lem,all,88,8.39,4.17,10.42,4.02,13.42,85
